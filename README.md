@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://files.catbox.moe/ytyrs4.png" width="100%" alt="XLILNYX OFFICIAL Header"/>
+  <img src="https://avatars.githubusercontent.com/u/211010489?s=400&u=5f1ca5cc90cfab7836389300a08f331a06a07516&v=4" width="75%" alt="XLILNYX OFFICIAL Header"/>
 </p>
 
 <h1 align="center">
